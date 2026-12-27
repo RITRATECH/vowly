@@ -8,11 +8,11 @@ Sprint 1 - Foundation
 
 ## Current Step
 
-Step 1.4 - Express API Foundation completed and validated locally.
+Step 1.5 - Worker App Foundation implemented and locally validated.
 
-Latest completed checkpoint commit: 1eaf8bb
+Latest completed checkpoint commit: 5b73a6e
 
-Preparing Step 1.4 Git checkpoint before Step 1.5 - Worker App Foundation.
+Preparing Step 1.5 Git checkpoint before proceeding to shared package configurations.
 
 ## Completed
 
@@ -49,7 +49,7 @@ Preparing Step 1.4 Git checkpoint before Step 1.5 - Worker App Foundation.
 - Typecheck passed.
 - ESLint passed.
 - Production build passed.
-- Frontend foundation committed and pushed to GitHub.
+- Frontend foundation committed and pushed.
 
 ### Backend API - apps/api
 
@@ -69,10 +69,28 @@ Preparing Step 1.4 Git checkpoint before Step 1.5 - Worker App Foundation.
 - API ESLint passed.
 - API build passed.
 - Workspace install completed successfully.
+- API foundation committed and pushed.
+
+### Worker - apps/worker
+
+- Worker package initialized.
+- Node.js + TypeScript configured.
+- ESM module configuration enabled.
+- Worker TypeScript configuration created.
+- Development script configured using tsx watch.
+- Build and start scripts configured.
+- ESLint flat configuration created.
+- Basic Worker entry point implemented.
+- Startup logs implemented.
+- SIGINT and SIGTERM shutdown handlers implemented.
+- Worker typecheck passed.
+- Worker ESLint passed.
+- Worker build passed.
+- Development startup verified locally.
+- Worker currently provides a lifecycle foundation only; queue and rendering logic are not implemented yet.
 
 ## Not Yet Completed
 
-- Worker application.
 - Shared package configurations.
 - Supabase project.
 - Database migrations.
@@ -92,16 +110,18 @@ Preparing Step 1.4 Git checkpoint before Step 1.5 - Worker App Foundation.
 - Next.js generated AGENTS.md during development startup. Review its relevance to Vowly project conventions later.
 - pnpm install may display ESLint peer dependency warnings in apps/web. No current lint failure observed.
 - API health endpoint is a foundation check only; authentication, database, business logic, and production configuration are not implemented yet.
-- API package has its own ESLint configuration. Keep frontend and API package configurations separate.
+- API and Worker packages have their own ESLint configurations. Keep frontend, API, and Worker configurations separate.
 - esbuild build scripts were previously not approved during pnpm approval flow. tsx has been verified working locally.
+- Worker currently does not connect to Redis or BullMQ.
+- Worker shutdown handler is implemented, but graceful shutdown logging was not independently verified because pnpm watch exited on SIGINT.
 
 ## Next Action
 
-Prepare Git checkpoint for Step 1.4 - Express API Foundation.
+Prepare Git checkpoint for Step 1.5 - Worker App Foundation.
 
-After committing and pushing the API foundation, proceed to Step 1.5 - Worker App Foundation.
+After committing and pushing the Worker foundation, proceed to the next Sprint 1 foundation step: shared package configurations.
 
-Initialize apps/worker with Node.js and TypeScript, prepare its development and build scripts, and verify workspace integration before implementing queue or rendering logic.
+Review package responsibilities and create their initial TypeScript/package configurations without introducing business logic prematurely.
 
 ## Architecture Decisions
 
